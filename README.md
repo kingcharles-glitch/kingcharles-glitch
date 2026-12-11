@@ -1,6 +1,6 @@
 # Hi, I'm Charles
 
-Aspiring data analyst working with SQL Server and Power BI.
+Professional data analyst working with Excel, SQL Server and Power BI.
 
 ## Projects
 - [FMCG Sales Analysis](https://github.com/kingcharles-glitch/fmcg-sql-powerbi-analysis): SQL Server data cleaning, relational modeling and a Power BI dashboard
